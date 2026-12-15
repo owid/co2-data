@@ -1,10 +1,10 @@
 # Data on CO2 and Greenhouse Gas Emissions by *Our World in Data*
 
-<!-- ============================== TEMPORARY TRANSITION BANNER ============================== -->
 > [!WARNING]
-> **This dataset is moving to a new home.**
+> **This dataset has moved to a new home: the [CO₂ and greenhouse gas emissions dataset page](https://ourworldindata.org/datasets/emissions/owid-co2) on *Our World in Data*.**
 >
-> The files in this repository are no longer updated. They hold the Global Carbon Budget 2026 release, with energy measured using the substitution method.
+> This repository is archived, and the files in it are no longer updated.
+> They hold the Global Carbon Budget 2026 release, with energy measured using the substitution method.
 >
 > The latest data is in new files, with energy measured as total energy supply instead. So their energy columns are not directly comparable with the old files, and `primary_energy_consumption` is now called `total_energy_supply`. [Read more about this change in how we measure primary energy](https://ourworldindata.org/primary-energy-measurement-change).
 >
@@ -14,25 +14,22 @@
 > - A [codebook](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.codebook.csv), with descriptions and sources for each indicator.
 > - A [sources file](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.sources.csv), with detailed information on each source.
 > - [Full documentation](https://catalog.ourworldindata.org/emissions/owid_co2/readme.md) for the dataset.
->
-> We are working on a better home for this dataset. Stay tuned!
-<!-- ============================ END TEMPORARY TRANSITION BANNER ============================ -->
 
-Our complete CO2 and Greenhouse Gas Emissions dataset is a collection of key metrics maintained by [*Our World in Data*](https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions). It is updated regularly and includes data on CO2 emissions (annual, per capita, cumulative and consumption-based), other greenhouse gases, energy mix, and other relevant metrics.
+Our complete CO2 and Greenhouse Gas Emissions dataset is a collection of key metrics maintained by [*Our World in Data*](https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions). The legacy release documented below includes data on CO2 emissions (annual, per capita, cumulative and consumption-based), other greenhouse gases, energy mix, and other relevant metrics. It remains available for download but is no longer updated.
 
-## The complete *Our World in Data* CO2 and Greenhouse Gas Emissions dataset
+## Legacy dataset (no longer updated)
 
-### 🗂️ Download our complete CO2 and Greenhouse Gas Emissions dataset : [CSV](https://owid-public.owid.io/data/co2/owid-co2-data.csv) | [XLSX](https://owid-public.owid.io/data/co2/owid-co2-data.xlsx) | [JSON](https://owid-public.owid.io/data/co2/owid-co2-data.json)
+### 🗂️ Download the legacy CO2 and Greenhouse Gas Emissions dataset: [CSV](https://owid-public.owid.io/data/co2/owid-co2-data.csv) | [XLSX](https://owid-public.owid.io/data/co2/owid-co2-data.xlsx) | [JSON](https://owid-public.owid.io/data/co2/owid-co2-data.json)
 
 The CSV and XLSX files follow a format of 1 row per location and year. The JSON version is split by country, with an array of yearly records.
 
 The indicators represent all of our main data related to CO2 emissions, other greenhouse gas emissions, energy mix, as well as other indicators of potential interest.
 
-We will continue to publish updated data on CO2 and Greenhouse Gas Emissions as it becomes available. Most metrics are published on an annual basis.
+Most metrics in this release have annual observations.
 
 A [full codebook](https://github.com/owid/co2-data/blob/master/owid-co2-codebook.csv) is made available, with a description and source for each indicator in the dataset. This codebook is also included as an additional sheet in the XLSX file.
 
-## Our source data and code
+## Source data and code for the legacy release
 
 The dataset is built upon a number of datasets and processing steps:
 
@@ -77,6 +74,8 @@ Additionally, to construct indicators per capita, per GDP, and per unit energy, 
 
 ## Changelog
 
+- 2026-12-15:
+  - Archived this repository. The dataset is now published on the [CO₂ and greenhouse gas emissions dataset page](https://ourworldindata.org/datasets/emissions/owid-co2) on *Our World in Data*.
 - 2026-11-10:
   - Updated dataset to use the latest version of the Global Carbon Budget (2026).
   - Land-use change emissions for each country are now the average of the three models used by the Global Carbon Project (BLUE, OSCAR and LUCE). Before, they came from the BLUE model only.
