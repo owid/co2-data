@@ -1,19 +1,24 @@
-# Data on CO2 and Greenhouse Gas Emissions by *Our World in Data*
+> [!CAUTION]
+> ## This repository has been archived and is no longer maintained
+>
+> The data in this repository was last updated on **November 10, 2026**.
+>
+> **Where to get the latest CO₂ and greenhouse gas emissions data:**
+> - Dataset page: [ourworldindata.org/datasets/emissions/owid-co2](https://ourworldindata.org/datasets/emissions/owid-co2)
+> - CSV: [catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv)
+> - XLSX: [catalog.ourworldindata.org/emissions/owid_co2/owid_co2.xlsx](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.xlsx)
+> - Codebook: [catalog.ourworldindata.org/emissions/owid_co2/owid_co2.codebook.csv](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.codebook.csv)
+> - Documentation & metadata: [catalog.ourworldindata.org/emissions/owid_co2/readme.md](https://catalog.ourworldindata.org/emissions/owid_co2/readme.md)
+>
+> **What changed in the latest data:**
+> - Energy is now measured as total energy supply, and no longer with the substitution method. So the energy columns are not directly comparable with the files in this repository. [Read more about this change in how we measure primary energy](https://ourworldindata.org/primary-energy-measurement-change).
+> - The column `primary_energy_consumption` is now called `total_energy_supply`.
+>
+> For programmatic access to any OWID dataset, see our [data access documentation](https://docs.owid.io/projects/etl/api/).
 
-> [!WARNING]
-> **This dataset has moved to a new home: the [CO₂ and greenhouse gas emissions dataset page](https://ourworldindata.org/datasets/emissions/owid-co2) on *Our World in Data*.**
->
-> This repository is archived, and the files in it are no longer updated.
-> They hold the Global Carbon Budget 2026 release, with energy measured using the substitution method.
->
-> The latest data is in new files, with energy measured as total energy supply instead. So their energy columns are not directly comparable with the old files, and `primary_energy_consumption` is now called `total_energy_supply`. [Read more about this change in how we measure primary energy](https://ourworldindata.org/primary-energy-measurement-change).
->
-> 🗂️ **Download the latest CO₂ dataset: [CSV](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv) | [XLSX](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.xlsx)**
->
-> Also available:
-> - A [codebook](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.codebook.csv), with descriptions and sources for each indicator.
-> - A [sources file](https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.sources.csv), with detailed information on each source.
-> - [Full documentation](https://catalog.ourworldindata.org/emissions/owid_co2/readme.md) for the dataset.
+---
+
+# Data on CO2 and Greenhouse Gas Emissions by *Our World in Data*
 
 Our complete CO2 and Greenhouse Gas Emissions dataset is a collection of key metrics maintained by [*Our World in Data*](https://ourworldindata.org/co2-and-other-greenhouse-gas-emissions). The legacy release documented below includes data on CO2 emissions (annual, per capita, cumulative and consumption-based), other greenhouse gases, energy mix, and other relevant metrics. It remains available for download but is no longer updated.
 
